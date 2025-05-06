@@ -4,7 +4,7 @@
 
 ## Getting started
 
-This project is an empirical model of some coridors and has the goal of showing the fast fading of channels.
+This project is an empirical model of some corridors and has the goal of showing the fast fading of different channels.
 ## Authors and acknowledgment
 This assignment was given by my professor.
 
